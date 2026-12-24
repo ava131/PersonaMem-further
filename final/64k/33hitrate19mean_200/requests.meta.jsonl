@@ -189,3 +189,12 @@
 {"pos": 188, "dialogue_slot": 132, "kind": "first", "copy": 1, "origin_index": 132, "tokens": 65388}
 {"pos": 189, "dialogue_slot": 133, "kind": "first", "copy": 1, "origin_index": 133, "tokens": 65497}
 {"pos": 190, "dialogue_slot": 122, "kind": "repeat", "copy": 2, "origin_index": 122, "tokens": 65450}
+{"pos": 191, "dialogue_slot": 20, "kind": "repeat", "copy": 3, "origin_index": 20, "tokens": 65383}
+{"pos": 192, "dialogue_slot": 111, "kind": "repeat", "copy": 3, "origin_index": 111, "tokens": 65521}
+{"pos": 193, "dialogue_slot": 123, "kind": "repeat", "copy": 2, "origin_index": 123, "tokens": 65274}
+{"pos": 194, "dialogue_slot": 124, "kind": "repeat", "copy": 2, "origin_index": 124, "tokens": 65455}
+{"pos": 195, "dialogue_slot": 125, "kind": "repeat", "copy": 2, "origin_index": 125, "tokens": 65533}
+{"pos": 196, "dialogue_slot": 126, "kind": "repeat", "copy": 2, "origin_index": 126, "tokens": 65481}
+{"pos": 197, "dialogue_slot": 127, "kind": "repeat", "copy": 2, "origin_index": 127, "tokens": 65486}
+{"pos": 198, "dialogue_slot": 128, "kind": "repeat", "copy": 2, "origin_index": 128, "tokens": 65452}
+{"pos": 199, "dialogue_slot": 129, "kind": "repeat", "copy": 2, "origin_index": 129, "tokens": 65367}
